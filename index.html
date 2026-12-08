@@ -1,12 +1,30 @@
-const urls = [
-    'https://www.surveycake.com/s/a8pWN',
-    'https://www.surveycake.com/s/2pBpV',
-    'https://www.surveycake.com/s/Wp4ny',
-    'https://www.surveycake.com/s/MVGXe'
-];
 
-// 隨機選擇一個版本
-const randomIndex = Math.floor(Math.random() * urls.length);
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>問卷載入中</title>
+</head>
+<body>
 
-// 自動跳轉
-window.location.href = urls[randomIndex];
+    <p>正在為您分配問卷，請稍候...</p>
+
+    <script>
+        const urls = [
+            'https://www.surveycake.com/s/a8pWN',
+            'https://www.surveycake.com/s/2pBpV',
+            'https://www.surveycake.com/s/Wp4ny',
+            'https://www.surveycake.com/s/MVGXe'
+        ];
+
+        // 隨機選擇一個版本
+        const randomIndex = Math.floor(Math.random() * urls.length);
+
+        // 自動跳轉
+        window.location.replace(urls[randomIndex]);
+    </script>
+
+</body>
+</html>
+
