@@ -1,0 +1,12 @@
+const urls = [
+    'https://www.surveycake.com/s/a8pWN',
+    'https://www.surveycake.com/s/2pBpV',
+    'https://www.surveycake.com/s/Wp4ny',
+    'https://www.surveycake.com/s/MVGXe'
+];
+
+// 隨機選擇一個版本
+const randomIndex = Math.floor(Math.random() * urls.length);
+
+// 自動跳轉
+window.location.href = urls[randomIndex];
